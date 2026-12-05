@@ -1,9 +1,9 @@
 {
-  "tag": "v2.0.0-beta.17",
-  "version_name": "2.0.0-beta.17",
-  "version_code": 76,
-  "apk_url": "https://github.com/srRodry/Valorum-Releases/releases/download/v2.0.0-beta.17/Valorum-2.0.0-beta.17.apk",
-  "sha256": "93c64e5d40d4526a0fc234f70c6d2d035b3dda53d4c8b4ccf561f1f4c7aac88c",
-  "size_bytes": 15881621,
-  "notes": "Beta 17 Preview: novo cartão Saldo acumulado na tela inicial. O total reúne os resultados operacionais registrados de todos os meses até hoje, mesmo ao consultar outro mês."
+  "tag": "v2.0.0-beta.18",
+  "version_name": "2.0.0-beta.18",
+  "version_code": 77,
+  "apk_url": "https://github.com/srRodry/Valorum-Releases/releases/download/v2.0.0-beta.18/Valorum-2.0.0-beta.18.apk",
+  "sha256": "e2626903f381062b7484f79bd7f57f49353cf120fc6014ce2c8c1ef3d9f31688",
+  "size_bytes": 15898005,
+  "notes": "Beta 18: Caixas encerrados organizados por mês e semana, com períodos antigos recolhidos. A mini central mostra a busca, a versão, as novidades, o progresso em porcentagem e a verificação do APK antes de instalar."
 }
