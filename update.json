@@ -1,9 +1,9 @@
 {
-  "tag": "v2.0.0-beta.18",
-  "version_name": "2.0.0-beta.18",
-  "version_code": 77,
-  "apk_url": "https://github.com/srRodry/Valorum-Releases/releases/download/v2.0.0-beta.18/Valorum-2.0.0-beta.18.apk",
-  "sha256": "e2626903f381062b7484f79bd7f57f49353cf120fc6014ce2c8c1ef3d9f31688",
-  "size_bytes": 15898005,
-  "notes": "Beta 18: Caixas encerrados organizados por mês e semana, com períodos antigos recolhidos. A mini central mostra a busca, a versão, as novidades, o progresso em porcentagem e a verificação do APK antes de instalar."
+  "tag": "v2.1.0",
+  "version_name": "2.1.0",
+  "version_code": 78,
+  "apk_url": "https://github.com/srRodry/Valorum-Releases/releases/download/v2.1.0/Valorum-2.1.0.apk",
+  "sha256": "a91c9d0240ae6be4cf2281404fc7aedd00b72245be28e5cb7bfd7e601c7a072a",
+  "size_bytes": 15897993,
+  "notes": "Valorum 2.1: entrada direta no login, Relatórios e Vencimentos mais fáceis de encontrar, sugestões e validação ao agendar, busca vazia com ação e data do último backup conferido. Caixa, saldo acumulado e formato de backup preservados."
 }
