@@ -7,23 +7,23 @@
 Canal oficial de distribuição para Android · **Pixel Code**
 
 <!-- download:start -->
-<p align="center"><a href="https://github.com/srRodry/Valorum-Releases/releases/download/v2.0.0-beta.18/Valorum-2.0.0-beta.18.apk"><img src="https://raw.githubusercontent.com/srRodry/Valorum-Releases/main/assets/download-android.svg" width="300" alt="Baixar Valorum 2.0.0-beta.18 para Android"></a></p>
+<p align="center"><a href="https://github.com/srRodry/Valorum-Releases/releases/download/v2.1.0/Valorum-2.1.0.apk"><img src="https://raw.githubusercontent.com/srRodry/Valorum-Releases/main/assets/download-android.svg" width="300" alt="Baixar Valorum 2.1.0 para Android"></a></p>
 
-<p align="center"><strong>2.0.0-beta.18</strong> · Beta de testes · Android 8.0 ou superior · 15.9 MB</p>
+<p align="center"><strong>2.1.0</strong> · Versão publicada · Android 8.0 ou superior · 15.9 MB</p>
 
-<p align="center"><a href="https://github.com/srRodry/Valorum-Releases/releases/tag/v2.0.0-beta.18">Detalhes deste lançamento</a> · <a href="https://github.com/srRodry/Valorum-Releases/releases/download/v2.0.0-beta.18/Valorum-2.0.0-beta.18.apk">Download direto do APK</a></p>
+<p align="center"><a href="https://github.com/srRodry/Valorum-Releases/releases/tag/v2.1.0">Detalhes deste lançamento</a> · <a href="https://github.com/srRodry/Valorum-Releases/releases/download/v2.1.0/Valorum-2.1.0.apk">Download direto do APK</a></p>
 
 Distribuição pelo GitHub. A publicação na Play Store está em preparação. O repositório e os downloads são públicos; compartilhar com um grupo pequeno não restringe o acesso.
 
-[Notas da versão](https://github.com/srRodry/Valorum-Releases/releases/tag/v2.0.0-beta.18) · [Verificação SHA-256](https://github.com/srRodry/Valorum-Releases/releases/download/v2.0.0-beta.18/SHA256SUMS.txt)
+[Notas da versão](https://github.com/srRodry/Valorum-Releases/releases/tag/v2.1.0) · [Verificação SHA-256](https://github.com/srRodry/Valorum-Releases/releases/download/v2.1.0/SHA256SUMS.txt)
 
 <details>
 <summary>Conferir a integridade do APK</summary>
 
-SHA-256 do arquivo `Valorum-2.0.0-beta.18.apk`:
+SHA-256 do arquivo `Valorum-2.1.0.apk`:
 
 ```text
-e2626903f381062b7484f79bd7f57f49353cf120fc6014ce2c8c1ef3d9f31688
+a91c9d0240ae6be4cf2281404fc7aedd00b72245be28e5cb7bfd7e601c7a072a
 ```
 
 </details>
