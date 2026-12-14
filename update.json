@@ -1,9 +1,9 @@
 {
-  "tag": "v2.1.0",
-  "version_name": "2.1.0",
-  "version_code": 78,
-  "apk_url": "https://github.com/srRodry/Valorum-Releases/releases/download/v2.1.0/Valorum-2.1.0.apk",
-  "sha256": "a91c9d0240ae6be4cf2281404fc7aedd00b72245be28e5cb7bfd7e601c7a072a",
-  "size_bytes": 15897993,
-  "notes": "Valorum 2.1: entrada direta no login, Relatórios e Vencimentos mais fáceis de encontrar, sugestões e validação ao agendar, busca vazia com ação e data do último backup conferido. Caixa, saldo acumulado e formato de backup preservados."
+  "tag": "v2.1.1",
+  "version_name": "2.1.1",
+  "version_code": 79,
+  "apk_url": "https://github.com/srRodry/Valorum-Releases/releases/download/v2.1.1/Valorum-2.1.1.apk",
+  "sha256": "573d9613cea82913e791e39d360226ea3c645d2f0080277783db44c7a44ee294",
+  "size_bytes": 15915705,
+  "notes": "Dois novos temas no Valorum 2.1.1. Sol combina branco perolado e ouro fosco. Lua combina grafite e dourado champanhe. Os dois trazem facetas e pontos de luz interligados, com os atalhos nas posições habituais. Para escolher, toque na paleta na tela inicial e selecione Sol ou Lua."
 }
